@@ -272,7 +272,7 @@ const menuCategories = [
         image: "/eggbiriyani.jpg",
       },
        {
-        name: "Fish and Fish Fry Masala",
+        name: "Fish Fry Masala",
         price: "129 SEK",
         description: "Soft, juicy fish pieces cooked with fragrant rice and rich, coastal spices.",
         image: "/fish.avif",
@@ -562,7 +562,7 @@ export default function MenuPage() {
 
 
         {/* for pdf download */}
-      <section className="flex justify-center items-center pb-20">
+      <section className="flex justify-center flex flex-col gap-2 items-center pb-20">
        <button
           onClick={() => {
             const link = document.createElement("a");
@@ -575,9 +575,9 @@ export default function MenuPage() {
                hover:bg-[#004b00] cursor-pointer hover:shadow-xl hover:shadow-black/70 hover:scale-105
                active:scale-95 transition-all duration-300"
         >
-          Download Menu For English & Sweden Version
+          Download Menu 
       </button>
-
+       <p className="text-[#004b00]">(English & Swedish versions available)</p>
       </section>
 
       {/* Tamil Thank You */}
